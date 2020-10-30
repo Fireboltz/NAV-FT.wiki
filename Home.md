@@ -1,4 +1,4 @@
-<h1 align='center'>NAVTP</h1>
+<h1 align='center'>NAV-FT</h1>
 
 ## Screens:
 
